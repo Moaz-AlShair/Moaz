@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Moaz Abdelfatah Al-Shair | Cybersecurity & Network Defense</title>
+
+    <!-- Font: Feel free to change if you prefer another -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+    <!-- Font Awesome Icons -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+        crossorigin="anonymous"
+        referrerpolicy="no-referrer"
+    />
+
+    <!-- Main Styles -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <!-- ================= HEADER & NAVIGATION ================= -->
+    <header class="site-header">
+        <div class="container nav-container">
+            <div class="logo">
+                <span class="logo-mark">&lt;/&gt;</span>
+                <span class="logo-text">Moaz<span>Sec</span></span>
+            </div>
+
+            <!-- Accessible hamburger menu using checkbox hack (no JS) -->
+            <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation" />
+            <label for="nav-toggle" class="nav-toggle-label">
+                <span></span>
+            </label>
+
+            <nav class="site-nav">
+                <ul>
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#certifications">Certifications</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ================= MAIN CONTENT ================= -->
+    <main>
+        <!-- ========== HERO SECTION ========== -->
+        <section id="hero" class="hero">
+            <div class="container hero-grid">
+                <div class="hero-text">
+                    <p class="hero-kicker">Computer Science &amp; AI Student</p>
+                    <h1>Moaz Abdelfatah <span>Al‑Shair</span></h1>
+                    <h2>Cybersecurity &amp; Network Defense Enthusiast</h2>
+                    <p class="hero-bio">
+                        I am a Computer Science and Artificial Intelligence student focused on
+                        <strong>Cybersecurity</strong> and <strong>Network Defense</strong>. I enjoy analyzing threats,
+                        hardening systems, and building secure solutions that protect critical infrastructure.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn btn-primary">
+                            <i class="fa-solid fa-shield-halved"></i>
+                            View Security Projects
+                        </a>
+                        <a href="#contact" class="btn btn-outline">
+                            <i class="fa-solid fa-envelope"></i>
+                            Contact Me
+                        </a>
+                        <a href="Moaz.docx" download class="btn btn-secondary">
+                            <i class="fa-solid fa-download"></i>
+                            Download CV
+                        </a>
+                    </div>
+                    <div class="hero-meta">
+                        <span><i class="fa-solid fa-location-dot"></i> Open to internships &amp; SOC roles</span>
+                        <span><i class="fa-solid fa-network-wired"></i> Network Defense &amp; Threat Monitoring</span>
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="hero-photo-frame">
+                        <!-- Use the stored image from the workspace -->
+                        <img
+                            src="protofolio.jpeg"
+                            alt="Portrait of Moaz Abdelfatah Al-Shair"
+                            class="hero-photo"
+                        />
+                        <div class="hero-status-pill">
+                            <span class="status-dot"></span>
+                            Available for Cybersecurity Internships
+                        </div>
+                    </div>
+                    <div class="hero-tags">
+                        <span><i class="fa-solid fa-lock"></i> SOC Analyst</span>
+                        <span><i class="fa-solid fa-bug-slash"></i> Threat Hunting</span>
+                        <span><i class="fa-solid fa-laptop-code"></i> Secure Coding</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== ABOUT SECTION ========== -->
+        <section id="about" class="section about">
+            <div class="container section-inner">
+                <header class="section-header">
+                    <h2><span>//</span> About Me</h2>
+                    <p>A brief overview of who I am and what drives my work in cybersecurity.</p>
+                </header>
+
+                <div class="about-grid">
+                    <div class="about-text">
+                        <p>
+                            I am a passionate Computer Science and Artificial Intelligence student with a strong interest
+                            in <strong>Cybersecurity</strong>, <strong>Network Defense</strong>, and
+                            <strong>Security Operations</strong>. I enjoy understanding how systems fail, how attackers
+                            think, and how to design defenses that can withstand real-world threats.
+                        </p>
+                        <p>
+                            My focus areas include network security, SIEM monitoring, incident response, and secure
+                            software design. I continuously sharpen my skills through hands-on projects, labs, and
+                            simulation environments.
+                        </p>
+                        <p>
+                            I am actively seeking opportunities as a <strong>Cybersecurity Intern</strong> or
+                            <strong>SOC Analyst</strong> where I can contribute to security teams, learn from experts,
+                            and help protect organizations from evolving cyber threats.
+                        </p>
+                    </div>
+
+                    <aside class="about-sidebar">
+                        <div class="about-highlight">
+                            <h3><i class="fa-solid fa-bullseye"></i> Career Interests</h3>
+                            <ul>
+                                <li>Security Operations Center (SOC)</li>
+                                <li>Network &amp; Infrastructure Defense</li>
+                                <li>Threat Detection &amp; Hunting</li>
+                                <li>Incident Response &amp; Forensics</li>
+                            </ul>
+                        </div>
+                        <div class="about-highlight">
+                            <h3><i class="fa-solid fa-graduation-cap"></i> Education</h3>
+                            <p>
+                                Computer Science &amp; Artificial Intelligence Student<br />
+                                <span class="muted">Specialization: Cybersecurity &amp; Network Defense</span>
+                            </p>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== SKILLS SECTION ========== -->
+        <section id="skills" class="section skills">
+            <div class="container section-inner">
+                <header class="section-header">
+                    <h2><span>//</span> Technical Skills</h2>
+                    <p>Core technical skills across programming, security, and tools.</p>
+                </header>
+
+                <div class="skills-grid">
+                    <article class="skill-card">
+                        <h3><i class="fa-solid fa-code"></i> Programming</h3>
+                        <ul class="skill-list">
+                            <li>Python</li>
+                            <li>C++</li>
+                            <li>Java</li>
+                            <li>JavaScript</li>
+                            <li>SQL</li>
+                        </ul>
+                    </article>
+
+                    <article class="skill-card">
+                        <h3><i class="fa-solid fa-shield-halved"></i> Security</h3>
+                        <ul class="skill-list">
+                            <li>Network Defense &amp; Monitoring</li>
+                            <li>SIEM (Log Analysis &amp; Alerts)</li>
+                            <li>IDS/IPS Concepts</li>
+                            <li>Threat Modeling &amp; Risk Assessment</li>
+                            <li>Incident Response Workflow</li>
+                            <li>Vulnerability Assessment &amp; Hardening</li>
+                        </ul>
+                    </article>
+
+                    <article class="skill-card">
+                        <h3><i class="fa-solid fa-toolbox"></i> Tools &amp; Platforms</h3>
+                        <ul class="skill-list">
+                            <li>Wireshark, Nmap</li>
+                            <li>Burp Suite, Metasploit (introductory)</li>
+                            <li>Linux (Ubuntu, Kali basics)</li>
+                            <li>Git &amp; GitHub</li>
+                            <li>Virtualization (VirtualBox / VMware)</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== CERTIFICATIONS SECTION ========== -->
+        <section id="certifications" class="section certifications">
+            <div class="container section-inner">
+                <header class="section-header">
+                    <h2><span>//</span> Certifications</h2>
+                    <p>Foundational certifications and courses that support my cybersecurity path.</p>
+                </header>
+
+                <div class="cert-list">
+                    <!-- Replace items below with your actual certifications as needed -->
+                    <article class="cert-item">
+                        <div class="cert-icon">
+                            <i class="fa-solid fa-certificate"></i>
+                        </div>
+                        <div class="cert-content">
+                            <h3>Foundations of Cybersecurity</h3>
+                            <p class="cert-meta">Course / Certification &middot; Platform / Provider</p>
+                            <p>
+                                Covered essential concepts such as security principles, threat types, basic security
+                                controls, and the role of SOC analysts.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="cert-item">
+                        <div class="cert-icon">
+                            <i class="fa-solid fa-certificate"></i>
+                        </div>
+                        <div class="cert-content">
+                            <h3>Network Security Fundamentals</h3>
+                            <p class="cert-meta">Course / Certification &middot; Platform / Provider</p>
+                            <p>
+                                Focused on TCP/IP, firewalls, VPNs, IDS/IPS, and secure network architectures.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="cert-item">
+                        <div class="cert-icon">
+                            <i class="fa-solid fa-certificate"></i>
+                        </div>
+                        <div class="cert-content">
+                            <h3>Linux &amp; Command Line for Security</h3>
+                            <p class="cert-meta">Course / Certification &middot; Platform / Provider</p>
+                            <p>
+                                Built strong command-line skills for working with logs, processes, permissions, and
+                                basic scripting in security environments.
+                            </p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== PROJECTS SECTION ========== -->
+        <section id="projects" class="section projects">
+            <div class="container section-inner">
+                <header class="section-header">
+                    <h2><span>//</span> Projects</h2>
+                    <p>Selected academic and personal projects with a focus on security-aware design.</p>
+                </header>
+
+                <div class="projects-grid">
+                    <!-- Hospital Management System -->
+                    <article class="project-card">
+                        <div class="project-header">
+                            <h3><i class="fa-solid fa-hospital"></i> Hospital Management System</h3>
+                            <span class="project-tag">Security-Aware Backend</span>
+                        </div>
+                        <p>
+                            A management system that handles patient records, appointments, and staff access levels
+                            while emphasizing secure data handling and access control.
+                        </p>
+                        <ul class="project-points">
+                            <li>Implemented role-based access control for doctors, nurses, and admins.</li>
+                            <li>Designed input validation and basic encryption for sensitive fields.</li>
+                            <li>Considered audit logging to track critical changes to records.</li>
+                        </ul>
+                        <div class="project-meta">
+                            <span><i class="fa-solid fa-code"></i> Technologies: e.g. Java / C# / SQL</span>
+                        </div>
+                    </article>
+
+                    <!-- Pharmacy System -->
+                    <article class="project-card">
+                        <div class="project-header">
+                            <h3><i class="fa-solid fa-prescription-bottle-medical"></i> Pharmacy System</h3>
+                            <span class="project-tag">Inventory &amp; Compliance</span>
+                        </div>
+                        <p>
+                            A pharmacy management solution for medicines, stock levels, and sales records with a focus
+                            on data integrity and controlled access.
+                        </p>
+                        <ul class="project-points">
+                            <li>Maintained accurate stock records with checks to prevent unauthorized changes.</li>
+                            <li>Introduced user authentication for pharmacists and managers.</li>
+                            <li>Designed database schema with constraints to protect transactional data.</li>
+                        </ul>
+                        <div class="project-meta">
+                            <span><i class="fa-solid fa-code"></i> Technologies: e.g. Python / Flask / SQL</span>
+                        </div>
+                    </article>
+
+                    <!-- SAR Project -->
+                    <article class="project-card">
+                        <div class="project-header">
+                            <h3><i class="fa-solid fa-satellite-dish"></i> SAR Project</h3>
+                            <span class="project-tag">Signal &amp; Data Analysis</span>
+                        </div>
+                        <p>
+                            A SAR-related project (Synthetic Aperture Radar / Search and Rescue context) focused on
+                            analyzing data securely and ensuring reliable communication of critical information.
+                        </p>
+                        <ul class="project-points">
+                            <li>Worked with data processing pipelines while respecting integrity and confidentiality.</li>
+                            <li>Applied secure coding practices for handling external data inputs.</li>
+                            <li>Documented potential attack surfaces and basic mitigation strategies.</li>
+                        </ul>
+                        <div class="project-meta">
+                            <span><i class="fa-solid fa-code"></i> Technologies: Customize based on your stack</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== CONTACT SECTION ========== -->
+        <section id="contact" class="section contact">
+            <div class="container section-inner">
+                <header class="section-header">
+                    <h2><span>//</span> Contact</h2>
+                    <p>Interested in working together or discussing cybersecurity? Let&apos;s connect.</p>
+                </header>
+
+                <div class="contact-grid">
+                    <div class="contact-card">
+                        <h3><i class="fa-solid fa-share-nodes"></i> Get in Touch</h3>
+                        <p>
+                            I am open to cybersecurity internships, SOC analyst roles, and security-focused student
+                            opportunities. Feel free to reach out through any of the channels below.
+                        </p>
+                        <ul class="contact-list">
+                            <!-- Update email / phone / LinkedIn URLs as needed -->
+                            <li>
+                                <i class="fa-solid fa-envelope"></i>
+                                <a href="mailto:moaz.alshair@example.com">moaz.alshair@example.com</a>
+                            </li>
+                            <li>
+                                <i class="fa-solid fa-phone"></i>
+                                <a href="tel:+201234567890">+20 1008900384</a>
+                            </li>
+                            <li>
+                                <i class="fa-brands fa-linkedin"></i>
+                                <a href="https://www.linkedin.com/in/moaz-alshair/" target="_blank" rel="noopener noreferrer">
+                                    LinkedIn Profile
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="contact-card contact-note">
+                        <h3><i class="fa-solid fa-message"></i> Quick Note</h3>
+                        <p>
+                            This portfolio highlights my journey in cybersecurity and network defense. I am constantly
+                            learning and improving my skills through projects, labs, and self-study.
+                        </p>
+                        <p>
+                            If you have a challenge, lab environment, or problem that involves security monitoring,
+                            incident response, or secure system design, I would be excited to contribute.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>&copy; <span id="year"></span> Moaz Abdelfatah Al-Shair. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#hero"><i class="fa-solid fa-arrow-up"></i> Back to top</a>
+            </div>
+        </div>
+        <!-- Note: Year can be updated manually since no JS is used -->
+    </footer>
+</body>
+</html>
